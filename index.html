@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You Can Fitness - Premium Gym in Hyderabad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0f0f0f;
+            --secondary: #ff6b9d;
+            --accent: #c44569;
+            --tertiary: #667eea;
+            --text-dark: #1a1a1a;
+            --text-light: #555;
+            --text-lighter: #999;
+            --bg-light: #f7f9fc;
+            --bg-white: #ffffff;
+            --border-color: #e8e8e8;
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.12);
+            --glow-pink: 0 0 30px rgba(255, 107, 157, 0.25);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: #fafbfc;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-family: 'Poppins', sans-serif;
+            letter-spacing: -1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--secondary), var(--accent));
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding-top: 120px;
+            background: linear-gradient(135deg, #ffffff 0%, #f7f9fc 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -40%;
+            right: -15%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 107, 157, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(30px); }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            animation: slideUp 0.8s ease-out;
+            padding: 0 2rem;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 4.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .tagline {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        .hero .rating {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: linear-gradient(135deg, rgba(255, 107, 157, 0.1) 0%, rgba(102, 126, 234, 0.1) 100%);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            margin-bottom: 2rem;
+            border: 1.5px solid rgba(255, 107, 157, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .hero .rating .stars {
+            color: #ffc107;
+            font-size: 1.2rem;
+            letter-spacing: 3px;
+        }
+
+        .hero .rating .text {
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        .special-badges {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: white;
+            padding: 0.7rem 1.2rem;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            box-shadow: var(--shadow-md);
+            animation: slideInUp 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        .badge:nth-child(1) { animation-delay: 0.1s; }
+        .badge:nth-child(2) { animation-delay: 0.2s; }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .badge-lgbtq {
+            color: #ff6b9d;
+            border-left: 4px solid #ff6b9d;
+        }
+
+        .badge-women {
+            color: #c44569;
+            border-left: 4px solid #c44569;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeIn 1s ease-out 0.4s both;
+        }
+
+        .btn {
+            padding: 1.1rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
+            color: #ffffff;
+            box-shadow: 0 10px 30px rgba(255, 107, 157, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 40px rgba(255, 107, 157, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--secondary);
+            border: 2.5px solid var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 107, 157, 0.05);
+            transform: translateY(-4px);
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            background: #ffffff;
+            padding: 6rem 2rem;
+        }
+
+        section {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 0.8rem;
+            text-align: center;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 1.15rem;
+            margin-bottom: 3rem;
+            font-weight: 500;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+            font-size: 1rem;
+        }
+
+        .about-highlights {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+            margin-top: 2rem;
+        }
+
+        .highlight-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(255, 107, 157, 0.05) 0%, rgba(102, 126, 234, 0.05) 100%);
+            border-radius: 12px;
+            border-left: 4px solid var(--secondary);
+            transition: all 0.3s ease;
+        }
+
+        .highlight-item:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .highlight-icon {
+            font-size: 2.2rem;
+            flex-shrink: 0;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .highlight-item h4 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .highlight-item p {
+            font-size: 0.95rem;
+            margin: 0;
+            color: var(--text-light);
+        }
+
+        .about-image {
+            font-size: 10rem;
+            text-align: center;
+            animation: floatImage 3s ease-in-out infinite;
+        }
+
+        @keyframes floatImage {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @media (max-width: 1024px) {
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        /* FEATURES SECTION */
+        .features {
+            background: linear-gradient(135deg, #f7f9fc 0%, #e8eef9 100%);
+            padding: 6rem 2rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 2px solid transparent;
+            transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--secondary), var(--accent));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-lg), var(--glow-pink);
+            border-color: var(--secondary);
+        }
+
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .feature-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: var(--text-dark);
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        /* AMENITIES SECTION */
+        .amenities {
+            background: white;
+            padding: 6rem 2rem;
+        }
+
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .amenity-badge {
+            background: linear-gradient(135deg, rgba(255, 107, 157, 0.1) 0%, rgba(102, 126, 234, 0.1) 100%);
+            padding: 2rem 1.5rem;
+            border-radius: 16px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .amenity-badge:hover {
+            transform: translateY(-8px);
+            border-color: var(--secondary);
+            background: linear-gradient(135deg, rgba(255, 107, 157, 0.15) 0%, rgba(102, 126, 234, 0.15) 100%);
+        }
+
+        .amenity-badge-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .amenity-badge h4 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        /* WHY US SECTION */
+        .why-us {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: #ffffff;
+            padding: 6rem 2rem;
+        }
+
+        .why-us .section-title {
+            background: linear-gradient(135deg, var(--secondary) 0%, #ffd89b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .why-us .section-subtitle {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .why-us-card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 107, 157, 0.2);
+            text-align: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .why-us-card:hover {
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateY(-8px);
+            border-color: var(--secondary);
+            box-shadow: 0 20px 40px rgba(255, 107, 157, 0.15);
+        }
+
+        .why-us-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--secondary) 0%, #ffd89b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+        }
+
+        .why-us-card h4 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .why-us-card p {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        /* CONTACT SECTION */
+        .contact {
+            background: #f7f9fc;
+            padding: 6rem 2rem;
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 12px;
+            border-left: 4px solid var(--secondary);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .contact-item h4 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+            color: var(--text-dark);
+        }
+
+        .contact-item p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        .contact-item a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 700;
+            transition: color 0.3s ease;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent);
+        }
+
+        .contact-map {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid var(--border-color);
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+            margin-top: 0.8rem;
+        }
+
+        .payment-badge {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--accent) 100%);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            .contact-map {
+                order: -1;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0f0f0f;
+            color: rgba(255, 255, 255, 0.7);
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid rgba(255, 107, 157, 0.2);
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        footer p {
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        /* ANIMATIONS */
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .slide-up {
+            animation: slideUp 0.8s ease-out forwards;
+        }
+
+        .stagger-delay-1 { animation-delay: 0.1s; }
+        .stagger-delay-2 { animation-delay: 0.2s; }
+        .stagger-delay-3 { animation-delay: 0.3s; }
+        .stagger-delay-4 { animation-delay: 0.4s; }
+        .stagger-delay-5 { animation-delay: 0.5s; }
+        .stagger-delay-6 { animation-delay: 0.6s; }
+
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="logo">YOU CAN Fitness</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="rating">
+                <span class="stars">★★★★☆</span>
+                <span class="text">4.5/5 • 378 Reviews</span>
+            </div>
+            
+            <div class="special-badges">
+                <div class="badge badge-lgbtq">🏳️‍🌈 LGBTQ+ Friendly</div>
+                <div class="badge badge-women">👩‍💼 Women-Owned</div>
+            </div>
+
+            <h1>YOU CAN ACHIEVE YOUR FITNESS DREAMS</h1>
+            <p class="tagline">Inclusive • Empowering • Transformative Fitness Experience</p>
+            <div class="cta-group">
+                <a href="tel:09000290006" class="btn btn-primary">📞 Call Now</a>
+                <a href="#contact" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2 class="section-title">About You Can Fitness</h2>
+                <p>
+                    Welcome to You Can Fitness, where everyone is welcome and empowered to achieve their fitness goals. As a proud women-owned gym, we celebrate diversity and create an inclusive space for the LGBTQ+ community and all fitness enthusiasts.
+                </p>
+                <p>
+                    Located in the premium Sangeetha Land Mark across two floors (4th & 5th), our state-of-the-art facility includes a swimming pool, modern equipment, and dedicated trainers committed to your success.
+                </p>
+                
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <div class="highlight-icon">🏳️‍🌈</div>
+                        <div>
+                            <h4>LGBTQ+ Friendly</h4>
+                            <p>A safe, welcoming space for everyone</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">♿</div>
+                        <div>
+                            <h4>Wheelchair Accessible</h4>
+                            <p>Dedicated accessible car park for all members</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">🏊</div>
+                        <div>
+                            <h4>Swimming Pool</h4>
+                            <p>Olympic-sized pool for complete fitness</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">🚀</div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features" id="features">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Comprehensive fitness solutions for everyone</p>
+        
+        <div class="features-grid">
+            <div class="feature-card fade-in stagger-delay-1">
+                <span class="feature-icon">🏋️‍♀️</span>
+                <h3>On-Site Services</h3>
+                <p>Professional trainers and premium equipment for personalized training sessions in our fully-equipped facility.</p>
+            </div>
+            <div class="feature-card fade-in stagger-delay-2">
+                <span class="feature-icon">🎥</span>
+                <h3>Online Classes</h3>
+                <p>Join live and on-demand fitness classes from anywhere, anytime with our flexible virtual training options.</p>
+            </div>
+            <div class="feature-card fade-in stagger-delay-3">
+                <span class="feature-icon">🏊</span>
+                <h3>Swimming Pool</h3>
+                <p>Full-service aquatic facilities for swimming, water aerobics, and complete cardiovascular training.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AMENITIES SECTION -->
+    <section class="amenities" id="amenities">
+        <h2 class="section-title">World-Class Amenities</h2>
+        <p class="section-subtitle">Everything you need for the ultimate fitness experience</p>
+        
+        <div class="amenities-grid">
+            <div class="amenity-badge fade-in stagger-delay-1">
+                <div class="amenity-badge-icon">🏊</div>
+                <h4>Swimming Pool</h4>
+            </div>
+            <div class="amenity-badge fade-in stagger-delay-2">
+                <div class="amenity-badge-icon">🚿</div>
+                <h4>Shower Facilities</h4>
+            </div>
+            <div class="amenity-badge fade-in stagger-delay-3">
+                <div class="amenity-badge-icon">🚻</div>
+                <h4>Restrooms</h4>
+            </div>
+            <div class="amenity-badge fade-in stagger-delay-4">
+                <div class="amenity-badge-icon">👥</div>
+                <h4>Gender-Neutral Toilets</h4>
+            </div>
+            <div class="amenity-badge fade-in stagger-delay-5">
+                <div class="amenity-badge-icon">📶</div>
+                <h4>Free Wi-Fi</h4>
+            </div>
+            <div class="amenity-badge fade-in stagger-delay-6">
+                <div class="amenity-badge-icon">👨‍👩‍👧‍👦</div>
+                <h4>Good for Kids</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US SECTION -->
+    <section class="why-us" id="why-us">
+        <h2 class="section-title">Why Choose You Can Fitness?</h2>
+        <p class="section-subtitle">The reasons members love us</p>
+        
+        <div class="why-us-grid">
+            <div class="why-us-card fade-in stagger-delay-1">
+                <div class="why-us-number">378+</div>
+                <h4>Happy Members</h4>
+                <p>Join our thriving community of fitness enthusiasts</p>
+            </div>
+            <div class="why-us-card fade-in stagger-delay-2">
+                <div class="why-us-number">4.5★</div>
+                <h4>Highly Rated</h4>
+                <p>Consistently praised for quality and service</p>
+            </div>
+            <div class="why-us-card fade-in stagger-delay-3">
+                <div class="why-us-number">👩‍💼</div>
+                <h4>Women-Owned</h4>
+                <p>Supporting female entrepreneurship in fitness</p>
+            </div>
+            <div class="why-us-card fade-in stagger-delay-4">
+                <div class="why-us-number">🌈</div>
+                <h4>Inclusive Space</h4>
+                <p>Celebrating diversity and empowering all</p>
+            </div>
+            <div class="why-us-card fade-in stagger-delay-5">
+                <div class="why-us-number">🏊</div>
+                <h4>Swimming Pool</h4>
+                <p>Premium aquatic facilities included</p>
+            </div>
+            <div class="why-us-card fade-in" style="animation-delay: 0.6s;">
+                <div class="why-us-number">📶</div>
+                <h4>Modern Tech</h4>
+                <p>Free Wi-Fi and online training options</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Ready to join our fitness community? Contact us today!</p>
+        
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h4>Address</h4>
+                        <p>4th & 5th Floors<br>Sangeetha Land Mark<br>Above Dry Fruit Den<br>Adjacent to Botanical Garden Road<br>Kondapur, Sri Ram Nagar<br>Gachibowli, Hyderabad<br>Telangana 500084</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <h4>Phone</h4>
+                        <a href="tel:09000290006">+91 9000 290 006</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">💳</div>
+                    <div>
+                        <h4>Payment Methods</h4>
+                        <div class="payment-methods">
+                            <span class="payment-badge">💳 Credit Cards</span>
+                            <span class="payment-badge">🏧 Debit Cards</span>
+                            <span class="payment-badge">📱 Google Pay</span>
+                            <span class="payment-badge">📲 NFC Mobile</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">🔑</div>
+                    <div>
+                        <h4>Membership</h4>
+                        <p>Membership required • Flexible plans available</p>
+                    </div>
+                </div>
+
+                <a href="tel:09000290006" class="btn btn-primary" style="width: fit-content; margin-top: 1rem;">📞 Call Us Now</a>
+            </div>
+
+            <div class="contact-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.2718142050287!2d78.37889731518376!3d17.444498687254267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93a1a1a1a1a1%3A0x1a1a1a1a1a1a1a1a!2sGachibowli%2C%20Hyderabad!5e0!3m2!1sen!2sin!4v1234567890123" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 You Can Fitness. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#features">Services</a>
+                <a href="#amenities">Amenities</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <p style="margin-top: 1.5rem; font-size: 0.85rem; color: rgba(255, 255, 255, 0.5);">
+                🌈 Empowering everyone to achieve their fitness dreams.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade in animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in, .slide-up').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
